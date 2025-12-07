@@ -1,0 +1,135 @@
+.stats-section {
+  width: 100%;
+  padding: 80px 0;
+  background: #ffffff;
+}
+
+/* MAIN CONTAINER */
+.stats-container {
+  width: 90%;
+  max-width: 1400px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  position: relative;
+  gap: 20px;
+}
+
+/* INDIVIDUAL STAT ITEM */
+.stat-box {
+  width: 25%;
+  text-align: left;
+  position: relative;
+  padding: 0 30px;
+}
+
+/* BIG NUMBER */
+.stat-number {
+  font-size: 52px;
+  font-weight: 600;
+  color: #8b0021;
+  margin-bottom: 12px;
+}
+
+/* LABEL TEXT */
+.stat-label {
+  font-size: 17px;
+  color: #333;
+  line-height: 1.5;
+  max-width: 230px;
+}
+
+/* VERTICAL LINE */
+.vertical-divider {
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 100px;
+  width: 1.5px;
+  background: #cccccc;
+}
+
+/* FADE-UP ANIMATION */
+.fade-up {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeUp 0.8s ease forwards;
+}
+
+@keyframes fadeUp {
+  to {
+      opacity: 1;
+      transform: translateY(0);
+  }
+}
+
+/* -----------------------------------
+ RESPONSIVE DESIGN
+------------------------------------ */
+
+/* TABLET VIEW (768px–992px) */
+@media (max-width: 992px) {
+  .stats-container {
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+  }
+
+  .stat-box {
+      width: 45%;
+      padding: 0;
+      text-align: center;
+  }
+
+  .vertical-divider {
+      display: none;
+  }
+
+  .stat-number {
+      font-size: 42px;
+  }
+
+  .stat-label {
+      max-width: 100%;
+      margin: auto;
+  }
+}
+
+/* MOBILE VIEW (<768px) */
+@media (max-width: 768px) {
+  .stat-box {
+      width: 100%;
+      text-align: center;
+      padding: 0 10px;
+  }
+
+  .stat-number {
+      font-size: 38px;
+  }
+
+  .stat-label {
+      font-size: 16px;
+      max-width: 95%;
+      margin: auto;
+  }
+}
+
+/* VERY SMALL SCREENS (<480px) */
+@media (max-width: 480px) {
+  .stats-section {
+      padding: 60px 0;
+  }
+
+  .stat-number {
+      font-size: 32px;
+  }
+
+  .stat-label {
+      font-size: 15px;
+  }
+
+  .stats-container {
+      gap: 30px;
+  }
+}

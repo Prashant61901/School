@@ -1,0 +1,162 @@
+.about-section {
+    width: 100%;
+    padding: 80px 0;
+    background: #f6f6f6;
+    position: relative;
+    overflow: hidden;
+  }
+  .about-btn {
+    background: #d4002e;
+    padding: 12px 24px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    display: inline-block;
+  }
+  
+  .about-link {
+    color: white;
+    text-decoration: none !important;
+    font-weight: 600;
+    font-size: 18px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .about-link .arrow {
+    transition: 0.3s ease;
+  }
+  
+  .about-btn:hover .arrow {
+    transform: translateX(5px);
+  }
+  
+  
+  /* CURVED BACKGROUND LINES */
+  .about-section::before,
+  .about-section::after {
+    content: "";
+    position: absolute;
+    width: 130%;
+    height: 300px;
+    top: 0;
+    left: -15%;
+   
+    background-size: contain;
+    opacity: 0.3;
+    pointer-events: none;
+  }
+  
+  .about-container {
+    width: 90%;
+    max-width: 1400px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+  }
+  
+  /* LEFT SIDE */
+  .about-left {
+    width: 50%;
+  }
+  
+  .about-title {
+    font-size: 48px;
+    font-weight: 600;
+    color: #0a0a2a;
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+    line-height: 1.2;
+  }
+  
+  .about-content-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    margin-bottom: 40px;
+  }
+  
+  .vertical-line {
+    width: 3px;
+    height: 150px;
+    background: #777;
+  }
+  
+  .about-text {
+    font-size: 18px;
+    color: #444;
+    line-height: 1.7;
+    max-width: 600px;
+  }
+  
+  /* BUTTON */
+  .about-btn {
+    padding: 12px 26px;
+    background: #c4002e;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .about-btn:hover {
+    background: #950021;
+  }
+  
+  .arrow {
+    font-weight: bold;
+  }
+  
+  /* RIGHT SIDE (IMAGE) */
+  .about-right img {
+    width: 100%;
+    max-width: 540px;
+    border-radius: 8px;
+    object-fit: cover;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  }
+  
+  /* RESPONSIVE DESIGN */
+  @media (max-width: 1000px) {
+    .about-container {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    .about-left, .about-right {
+      width: 100%;
+    }
+  
+    .about-content-box {
+      flex-direction: row;
+      justify-content: center;
+    }
+  
+    .vertical-line {
+      height: 100px;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .about-title {
+      font-size: 34px;
+    }
+  
+    .about-text {
+      font-size: 16px;
+    }
+  
+    .vertical-line {
+      height: 80px;
+    }
+  }
+  

@@ -1,0 +1,128 @@
+.academic-section {
+    width: 100%;
+    padding: 80px 0;
+    background: #f6f6f6;
+  }
+  
+  .academic-container {
+    width: 90%;
+    max-width: 1400px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 60px;
+  }
+  
+  /* LEFT SIDE */
+  .academic-left {
+    width: 50%;
+  }
+  
+  .academic-title {
+    font-size: 42px;
+    font-weight: 600;
+    color: #0a0a2a;
+    margin-bottom: 20px;
+  }
+  
+  .academic-text {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #555;
+    max-width: 550px;
+  }
+  
+  /* RIGHT SIDE CARD */
+  .academic-right {
+    width: 50%;
+    display: flex;
+    justify-content: flex-start;
+  }
+  
+  .activity-card {
+    width: 100%;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #e2e2e2;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.08);
+  }
+  
+  .card-title {
+    font-size: 22px;
+    font-weight: 600;
+    color: #0a0a2a;
+    margin-bottom: 20px;
+  }
+  
+  /* ACTIVITY LIST */
+  .activity-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .activity-list li {
+    font-size: 17px;
+    color: #333;
+    padding: 8px 0;
+    display: flex;
+    align-items: center;
+  }
+  
+  .check {
+    color: #0a0a2a;
+    font-size: 16px;
+    margin-right: 10px;
+    font-weight: bold;
+  }
+  
+  /* ANIMATION */
+  .fade-up {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeUp 0.9s ease forwards;
+  }
+  
+  @keyframes fadeUp {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* RESPONSIVE */
+  @media (max-width: 992px) {
+    .academic-container {
+      flex-direction: column;
+    }
+  
+    .academic-left,
+    .academic-right {
+      width: 100%;
+    }
+  
+    .activity-card {
+      margin-top: 20px;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .academic-title {
+      font-size: 32px;
+    }
+  
+    .academic-text {
+      font-size: 16px;
+    }
+  
+    .card-title {
+      font-size: 20px;
+    }
+  
+    .activity-list li {
+      font-size: 16px;
+    }
+  }
+  

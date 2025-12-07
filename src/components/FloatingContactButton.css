@@ -1,0 +1,92 @@
+/* Wrapper */
+.floating-wrapper {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 9999;
+  }
+  
+  /* Main floating button */
+  .floating-btn {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: #a06cd5;
+    border: none;
+    color: #fff;
+    font-size: 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+  
+  .floating-btn:hover {
+    transform: scale(1.1);
+  }
+  
+  /* Expanded icons container */
+  .floating-icons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 10px;
+    align-items: center;
+    animation: fadeIn 0.3s ease;
+  }
+  
+  /* Individual icons */
+  .icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 23px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.3);
+    transition: 0.25s;
+    border: none;
+  }
+  
+  /* Colors */
+  .whatsapp {
+    background: #25d366;
+  }
+  
+  .email {
+    background: #ff4d4d;
+  }
+  
+  .close {
+    background: #a06cd5;
+  }
+  
+  .icon:hover {
+    transform: translateY(-3px);
+  }
+  
+  /* Fade animation */
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  /* Mobile Responsive */
+  @media (max-width: 500px) {
+    .floating-btn {
+      width: 55px;
+      height: 55px;
+      font-size: 22px;
+    }
+    .icon {
+      width: 45px;
+      height: 45px;
+      font-size: 20px;
+    }
+  }
+  

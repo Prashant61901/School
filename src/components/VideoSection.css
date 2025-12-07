@@ -1,0 +1,81 @@
+.video-section {
+  position: relative;
+  width: 100%;
+  height: calc(100vh - 80px); /* Desktop header height */
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+}
+  
+  /* Make header height dynamic */
+  @media (max-width: 900px) {
+    .video-section {
+      height: calc(100vh - 70px);
+    }
+  }
+  /* Adjust height for tablets */
+@media (max-width: 992px) {
+  .video-section {
+    height: calc(100vh - 70px);
+  }
+}
+.bg-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;   /* Always fills entire screen responsively */
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}
+  /* Adjust height for small mobile screens */
+@media (max-width: 600px) {
+  .video-section {
+    height: calc(100vh - 60px);
+  }
+}
+.video-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.35);
+  z-index: 2;
+}
+  
+.video-content {
+  position: relative;
+  z-index: 3;
+  text-align: center;
+  color: #fff;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 100%;
+  padding: 0 20px;
+}
+  /* Fix for ultra small devices */
+@media (max-width: 480px) {
+  .video-section {
+    height: calc(100vh - 50px);
+  }
+
+  .bg-video {
+    object-fit: cover;
+    width: 120%;
+    height: 120%; /* Ensures video always covers screen */
+  }
+
+  .video-overlay {
+    background: rgba(0, 0, 0, 0.45); /* Slightly darker on mobile */
+  }
+}
+
+/* Safe area for iPhone notch (Dynamic Island) */
+@supports (padding: env(safe-area-inset-top)) {
+  .video-section {
+    padding-top: env(safe-area-inset-top);
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
